@@ -1,0 +1,21 @@
+/*--Index.html--*/
+.card-title{
+    text-align: center;
+    margin: 350px;
+    font-size: 47px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.card-img{
+    opacity: 29%;
+}
+/*--Gym.html--*/
+.carousel-item img{
+    height: 700px;
+    width: 1900px;
+    object-fit: fit;
+    transition: tranform 0.5s ease;
+}
+/*--cycling.html--*/
+.card-body p{
+    text-align: center
+}
